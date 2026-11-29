@@ -1,0 +1,9 @@
+{
+	"appId": "com.ludospider.offline",
+	"appName": "Ludo Spider",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false,
+		"backgroundColor": "#0e0b1a"
+	}
+}
